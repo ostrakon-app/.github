@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ostrakon-app/.github/main/.github/assets/ostrakon-lockup-dark.svg">
-  <img src="https://raw.githubusercontent.com/ostrakon-app/.github/main/.github/assets/ostrakon-lockup-light.svg" alt="Ostrakon" width="160">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ostrakon-app/.github/main/.github/assets/ostrakon-symbol-dark.svg">
+  <img src="https://raw.githubusercontent.com/ostrakon-app/.github/main/.github/assets/ostrakon-symbol-light.svg" alt="Ostrakon" width="96">
 </picture>
 
 # Ostrakon
@@ -16,7 +16,9 @@ follow them live.
 
 Built and run by one person. The server is self-hostable and AGPL. The CLI and the plugin are MIT.
 
-| Repo | What | Licence | Release |
+Early stage.
+
+| Repo | What | License | Release |
 |------|------|---------|---------|
 | [ostrakon](https://github.com/ostrakon-app/ostrakon) | Self-hosted event and counter tracking: triggers, HTTP ingestion, live counts and breakdowns | AGPL-3.0 | [![Release](https://img.shields.io/github/v/release/ostrakon-app/ostrakon?style=flat)](https://github.com/ostrakon-app/ostrakon/releases) |
 | [ostra](https://github.com/ostrakon-app/ostra) | Terminal client for the Ostrakon API: send events, stream counts, manage triggers and keys | MIT | [![Release](https://img.shields.io/github/v/release/ostrakon-app/ostra?style=flat)](https://github.com/ostrakon-app/ostra/releases) |
