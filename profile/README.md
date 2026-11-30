@@ -16,12 +16,7 @@ below gives a 404, the repo is not public yet.
 
 Start with the [getting started guide](https://github.com/ostrakon-app/ostrakon/blob/main/docs/guides/getting-started.md).
 
-Hosted instance: `https://ostrakon.dev`
-
-TODO(R3): the domain is not in service yet.
+Website: [https://ostrakon.dev](https://ostrakon.dev), documentation: [https://docs.ostrakon.dev](https://docs.ostrakon.dev)
 
 Security reports: the process is the same for the 3 repos. Email security@ostrakon.dev or use
 GitHub's private vulnerability reporting, see the `SECURITY.md` of each repo.
-
-TODO(human): the mailbox must be created and tested, and private vulnerability reporting enabled on
-the 3 repos, before this goes public.
